@@ -1,0 +1,13 @@
+Elyu Playbook iOS App Install Steps
+
+1. Upload everything inside this folder to an HTTPS website, such as GitHub Pages, Netlify, Vercel, or your own hosting.
+2. On the iPhone, open the hosted index.html link in Safari.
+3. Tap Share.
+4. Tap Add to Home Screen.
+5. Name it Elyu Playbook, then tap Add.
+6. Open Elyu Playbook from the Home Screen. It should launch fullscreen like an app.
+
+Notes:
+- A local file:/// HTML page can open in a browser, but iOS needs a hosted web URL for the Home Screen app and service worker offline behavior.
+- The first visit should be online so the app shell and assets can cache.
+- A true native App Store app would need a Mac, Xcode, and an Apple Developer account.
